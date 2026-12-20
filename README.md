@@ -8,7 +8,7 @@ You can't teach a model every single situation. A chatbot can say "I don't know"
 
 Next: master's in robotics / ECE, Fall 2027. I don't want to do the same old thing again and again. I want to understand systems and build new ones.
 
-[Website](https://siddharth-j.com) · [LinkedIn](https://linkedin.com/in/siddharth-j-246525201)
+[Website](https://siddharth-j.com) · [LinkedIn](https://linkedin.com/in/siddharth-j-246525201) · [X (@Deployerror)](https://x.com/Deployerror)
 
 ---
 
