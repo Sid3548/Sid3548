@@ -14,7 +14,7 @@ Next: master's in robotics / ECE, Fall 2027. I don't want to do the same old thi
 
 ## Papers & experiments
 
-- **An Assurance Is Not Evidence: Answerability Claims Change What Agents Assert** — tells an LLM agent "this is answerable" and measures how it starts asserting unsupported answers instead of abstaining. *Being submitted to an AAAI 2027 workshop.*
+- **An Assurance Is Not Evidence: Answerability Claims Change What Agents Assert** — tells an LLM agent "this is answerable" and measures how it starts asserting unsupported answers instead of abstaining. *Accepted (poster) at the EvalAIScientists workshop, AAAI-27, Montréal, February 2027.*
 - **[Decomposed Swarm Fusion (DSF): A Hypothesis for Multi-Axis Conceptual Fidelity Through Functionally Specialized Lightweight Networks](https://zenodo.org/records/20360400)** — single-author hypothesis paper. Instead of one big model holding every axis of meaning, a swarm of small specialised networks sharing one latent space. Predictions + falsification criteria, no experiments yet. Zenodo preprint, DOI [10.5281/zenodo.20360400](https://doi.org/10.5281/zenodo.20360400).
 - **[Capability degradation mapping](https://github.com/Sid3548/capability-relationship-map)** — experiment. Remove MLP neurons from a small language model task by task: when does a capability fall off a cliff, and what breaks along with it? Pilot + v2 done, write-up paused.
 - **[esp32-signal-fault-mlp](https://github.com/Sid3548/esp32-signal-fault-mlp)** — experiment. ~2 KB int8 neural net that tells a healthy signal from a faulty one on an ESP32. Simulated in Wokwi, synthetic data, and it says so.
